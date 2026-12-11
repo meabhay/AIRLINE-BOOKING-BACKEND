@@ -1,0 +1,17 @@
+{
+  "name": "airline-booking",
+  "version": "1.0.0",
+  "description": "A starter pack for airline-booking",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch src/index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "http-status-codes": "^2.3.0",
+    "winston": "^3.19.0"
+  }
+}
